@@ -169,7 +169,7 @@ npm run build
 ```yaml
 tool_invocation:
   command: "npm run build"
-  workdir: "/Users/shunsuke/Dev/project"
+  workdir: "./project"
   timestamp: "2025-10-08T12:34:56Z"
   status: "passed"
   notes: "Build completed in 45s"
